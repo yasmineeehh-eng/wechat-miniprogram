@@ -1,0 +1,8 @@
+interface:
+  display_name: "TDesign Mini Program"
+  short_description: "Use Tencent TDesign components in WeChat Mini Program UI."
+  brand_color: "#0052D9"
+  default_prompt: "Use $tdesign-miniprogram to build this Mini Program page with TDesign components."
+
+policy:
+  allow_implicit_invocation: true

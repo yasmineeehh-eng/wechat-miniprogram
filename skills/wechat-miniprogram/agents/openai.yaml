@@ -1,0 +1,8 @@
+interface:
+  display_name: "WeChat Mini Program"
+  short_description: "Build, debug, and optimize native WeChat Mini Programs."
+  brand_color: "#07C160"
+  default_prompt: "Use $wechat-miniprogram to review this Mini Program feature and implement it with native WXML, WXSS, and wx APIs."
+
+policy:
+  allow_implicit_invocation: true
